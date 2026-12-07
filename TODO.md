@@ -18,7 +18,7 @@
 - [x] Website page for Shanty Creek Chalet (live at bkstays.com/shanty-creek-chalet/)
 
 - [ ] Hospitable Direct: add Shanty to the booking widget (Reserve showed "no published Direct site") and to the search widget
-- [ ] Website gallery: match Airbnb photo order (Brandon will do later)
+- [x] Website gallery: matches Airbnb (81 photos, synced Dec 8)
 
 ## Later: compliance pass (all homes)
 - [ ] Full listing analysis against the new Airbnb rules (from 20 Nov 2026)
