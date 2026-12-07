@@ -13,9 +13,12 @@
 
 ## Shanty Creek Chalet: other
 - [ ] Hot tub section: confirm steps once the new jacuzzi (same as Bellaire Ex / Das Himmel Haus) is installed
-- [ ] Hospitable title still says "Sleeps 18" (Airbnb and guidebook say 16)
-- [ ] Hospitable "Allow children" is off (rule: children allowed everywhere)
-- [ ] Website page for Shanty Creek Chalet (guidebook is live; no website page yet)
+- [x] Hospitable title still says "Sleeps 18" (Airbnb and guidebook say 16)
+- [x] Hospitable "Allow children" is off (rule: children allowed everywhere)
+- [x] Website page for Shanty Creek Chalet (live at bkstays.com/shanty-creek-chalet/)
+
+- [ ] Hospitable Direct: add Shanty to the booking widget (Reserve showed "no published Direct site") and to the search widget
+- [ ] Website gallery: match Airbnb photo order (Brandon will do later)
 
 ## Later: compliance pass (all homes)
 - [ ] Full listing analysis against the new Airbnb rules (from 20 Nov 2026)
