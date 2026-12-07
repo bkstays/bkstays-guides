@@ -99,6 +99,15 @@
   "guide": "ripshin-heights"
  },
  {
+  "slug": "shanty-creek-chalet",
+  "name": "Shanty Creek Chalet",
+  "uuid": "e27794ff-0436-469b-9777-8a0fbccc6a1e",
+  "hid": "2546595",
+  "state": "michigan",
+  "old": "/shanty-creek-chalet",
+  "guide": "shanty-creek-chalet"
+ },
+ {
   "slug": "sky-high-drive",
   "name": "Sky High Lodge",
   "uuid": "d78381a1-81cb-45df-bf75-44c81354345c",
