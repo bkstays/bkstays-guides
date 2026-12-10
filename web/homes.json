@@ -72,6 +72,15 @@
   "guide": "iron-range-retreat"
  },
  {
+  "slug": "juniper-ridge",
+  "name": "Juniper Ridge",
+  "uuid": "49b1a43d-81ff-4ca4-b5ef-4fd68a416a09",
+  "hid": "2574091",
+  "state": "georgia",
+  "old": "/juniper-ridge",
+  "guide": "juniper-ridge"
+ },
+ {
   "slug": "mcstay-in-mccay",
   "name": "McStay in McCay",
   "uuid": "0abaceb0-1d73-4995-9541-d538a22e6b1a",
