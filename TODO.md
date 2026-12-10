@@ -21,7 +21,7 @@
 - [x] Website gallery: matches Airbnb (81 photos, synced Dec 8)
 
 ## Juniper Ridge
-- [ ] Owner answers for the 33 highlighted guidebook items (questions doc sent to owner)
+- [ ] Owner answers (questions doc) -> add to guidebook: Wi-Fi name/password, gate code + directions, door lock, EV charger, firewood, hot tub + fireplace controls, river lot directions, trash, thermostats, etc. Guidebook is live without them.
 - [x] Hospitable Direct: Juniper Ridge added to the www.bkstays.com site (URL set, checkout tested Dec 10)
 - [ ] Set guidebook link in Hospitable (bkstays.com/juniper-ridge/guidebook/)
 - [ ] Listing text: bunk room "shares Bathroom 4 with bedroom 4" should be bedroom 5
