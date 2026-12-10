@@ -171,21 +171,21 @@
      "items": [
       {
        "title": "Driving Directions",
-       "html": "<p><strong>Address</strong>: 81 Whisper Creek Lane, Blue Ridge, GA 30513</p><p>Juniper Ridge is in <strong>River Ridge on the Toccoa</strong>, a private gated community about 4 miles from downtown Blue Ridge. Map apps can route you to the wrong neighborhood, so please follow these directions for the last few miles:</p><p><mark class=\"ask\">Need from owner: turn-by-turn directions from Blue Ridge to the gate and from the gate to the house</mark></p><p>Roads inside the community are gravel. Please drive slowly.</p>",
+       "html": "<p><strong>Address</strong>: 81 Whisper Creek Lane, Blue Ridge, GA 30513</p><p>Juniper Ridge is in <strong>River Ridge on the Toccoa</strong>, a private gated community about 4 miles from downtown Blue Ridge. Map apps can route you to the wrong neighborhood, so please use the directions we send you before arrival.</p><p>Roads inside the community are gravel. Please drive slowly.</p>",
        "photo": "juniper-ridge-gate.jpg"
       },
       {
        "title": "Gate Code",
-       "html": "<p>River Ridge is a gated community. Your gate code is:</p><p><mark class=\"ask\">Need from owner: gate code + how the keypad works</mark></p><p>Please do not share the gate code outside your group.</p>"
+       "html": "<p>River Ridge is a gated community. Your gate code is sent to you before arrival.</p><p>Please do not share the gate code outside your group.</p>"
       },
       {
        "title": "Access Codes / Instructions",
-       "html": "<p>Juniper Ridge has self check-in through the smart lock on the front door. Your door code is:</p><p><mark class=\"ask\">Need from owner: front door lock model + how to lock it</mark></p><p>Please make sure all exterior doors are locked whenever you leave.</p><p>* If for some reason the code doesn't work please call us at <a href=\"tel:+17752578297\">775-257-8297 (775-BKSTAYS)</a>. <mark class=\"ask\">Need from owner: backup lockbox or spare key location + code</mark></p>",
+       "html": "<p>Juniper Ridge has self check-in through the smart lock on the front door. Your door code is sent to you before arrival.</p><p>Please make sure all exterior doors are locked whenever you leave.</p><p>* If for some reason the code doesn't work please call us at <a href=\"tel:+17752578297\">775-257-8297 (775-BKSTAYS)</a>.</p>",
        "photo": "juniper-ridge-entry.jpg"
       },
       {
        "title": "Parking + EV Charger",
-       "html": "<p>The driveway fits up to <strong>4 vehicles</strong>, right at the front entry. Please don't park on the street or on community roads.</p><p>There is an <strong>EV charger</strong> in the driveway for guest use. <mark class=\"ask\">Need from owner: EV charger type, plug, location + any app needed</mark></p><p>Trailers, boats and RVs: <mark class=\"ask\">Need from owner: are trailers/boats/RVs allowed?</mark></p>",
+       "html": "<p>The driveway fits up to <strong>4 vehicles</strong>, right at the front entry. Please don't park on the street or on community roads.</p><p>There is an <strong>EV charger</strong> in the driveway for guest use.</p>",
        "photo": "juniper-ridge-driveway.jpg"
       },
       {
@@ -227,7 +227,7 @@
       },
       {
        "title": "Check-out Process",
-       "html": "<p>Standard check-out is at 10:00 AM on your departure date (Unless you've paid for a late check-out).</p><p>When you've concluded your stay, technically, you can just leave no questions asked lol :) But, if you really wanted to give our cleaning team some love - we would appreciate it if you would take care of a few simple things:</p><ul><li>Dishwasher - load and start the dishwasher</li><li>Trash - Remove Trash and place in the outdoor trash can(s). <mark class=\"ask\">Need from owner: where the trash cans are</mark></li><li>Towels - Place used towels in the shower.</li><li>Hot Tub - Put the cover back on and latch it</li><li>Fireplaces + Fire Pits - Make sure all 3 gas fireplaces are off and both fire pits are fully out</li><li>Lock-Up - Ensure all exterior doors are locked. <mark class=\"ask\">Need from owner: list of exterior doors + how each locks</mark></li></ul><p>We hope you had a wonderful stay and wish you safe travels back home!</p>"
+       "html": "<p>Standard check-out is at 10:00 AM on your departure date (Unless you've paid for a late check-out).</p><p>When you've concluded your stay, technically, you can just leave no questions asked lol :) But, if you really wanted to give our cleaning team some love - we would appreciate it if you would take care of a few simple things:</p><ul><li>Dishwasher - load and start the dishwasher</li><li>Trash - Remove Trash and place in the outdoor trash can(s). </li><li>Towels - Place used towels in the shower.</li><li>Hot Tub - Put the cover back on and latch it</li><li>Fireplaces + Fire Pits - Make sure all 3 gas fireplaces are off and both fire pits are fully out</li><li>Lock-Up - Ensure all exterior doors are locked. </li></ul><p>We hope you had a wonderful stay and wish you safe travels back home!</p>"
       },
       {
        "title": "Lost and Found",
@@ -263,10 +263,6 @@
        "html": "<p>Guest agrees to comply with all local, county, and state fire restrictions, including any active burn bans or official fire safety regulations. Guest is responsible for helping maintain a fire-safe environment throughout their stay. This includes, but is not limited to; Ensuring that all outdoor fires (e.g., bonfires or fire pits) are fully extinguished after use, before going to bed, and before vacating the property; Never leaving open flames or burning embers unattended; Using only designated fire areas and keeping all fires small, controlled, and manageable; Ensuring fire extinguishers located in the home are accessible at all times and used in case of fire emergencies.</p><p>Additionally, Guest(s) acknowledges that outdoor grills must be cleaned and properly maintained after each use to prevent fire hazards. Guest agrees to: Clean the grill thoroughly after each use; Remove all grease and dispose of it safely in the trash (never on the ground or around the property); Ensure the grill is turned off, left in safe, clean, and operable condition, and covered if applicable; Keep a fire extinguisher nearby when using the grill.</p><p>Failure to follow fire safety guidelines may result in fines, eviction, or financial liability for any resulting damages.</p>"
       },
       {
-       "title": "Garbage Disposal",
-       "html": "<p><mark class=\"ask\">Need from owner: is there a garbage disposal?</mark></p>"
-      },
-      {
        "title": "Jacuzzi",
        "html": "<p>Never Add Any Foreign Substance To The Jacuzzi (No Bubbles or Soaps)!</p><p>Always Put The Cover Back On When Not In Use!</p><p>Do Not Raise The Temp Above 102°F</p><p>The jacuzzi is thoroughly inspected after each guest. Failure to adhere will cause additional maintenance and cleaning measures, or worse, damage to the unit. Fines will be imposed if evidence of foreign substance or damage is found during inspection. </p>",
        "photoHidden": "bdb92de2f95b55e882ee68746ec1b639.jpg"
@@ -293,7 +289,7 @@
       },
       {
        "title": "Septic and Plumbing",
-       "html": "<p>Please <strong>only put toilet paper</strong> in the toilet and throw the remaining in the trash!</p><p>Tampons, baby wipes, paper towels, or anything other than toilet paper in the toilet will clog the drain/tank. This can result in clogged toilets, and septic damage and will result in damage fees.</p><p><mark class=\"ask\">Need from owner: septic or sewer?</mark></p>"
+       "html": "<p>Please <strong>only put toilet paper</strong> in the toilet and throw the remaining in the trash!</p><p>Tampons, baby wipes, paper towels, or anything other than toilet paper in the toilet will clog the drain/tank. This can result in clogged toilets, and septic damage and will result in damage fees.</p>"
       },
       {
        "title": "Smoking",
@@ -305,7 +301,7 @@
       },
       {
        "title": "Community Rules (River Ridge)",
-       "html": "<p>River Ridge on the Toccoa is a private community. Please be respectful of our neighbors, keep noise down outdoors, and drive slowly on the gravel roads.</p><p><mark class=\"ask\">Need from owner: River Ridge HOA rules for guests</mark></p>"
+       "html": "<p>River Ridge on the Toccoa is a private community. Please be respectful of our neighbors, keep noise down outdoors, and drive slowly on the gravel roads.</p>"
       },
       {
        "title": "Quiet Hours",
@@ -325,7 +321,7 @@
      "items": [
       {
        "title": "Wi-Fi / Internet Details",
-       "html": "<p>There is free 1 Gig Wi-Fi throughout the home. The details are:</p><p>Wi-Fi Name: <mark class=\"ask\">Need from owner: network name</mark><br>Password: <mark class=\"ask\">Need from owner: password</mark></p><p>The service is provided for your enjoyment but you are responsible for safe and appropriate use and complying with all laws. If there is any loss of service please contact us.</p>"
+       "html": "<p>There is free 1 Gig Wi-Fi throughout the home.</p><p>The service is provided for your enjoyment but you are responsible for safe and appropriate use and complying with all laws. If there is any loss of service please contact us.</p>"
       }
      ]
     }
@@ -341,7 +337,7 @@
      "items": [
       {
        "title": "Accessible Main Level",
-       "html": "<p>The main level is wheelchair accessible, with a <strong>step-free entry</strong> from the driveway and accessible parking right at the front door.</p><p>Bedroom 4 (main level primary) has an accessible en suite with a <strong>zero-entry roll-in shower</strong>, built-in bench, grab bars, handheld shower and a <strong>roll-under vanity</strong>.</p><p>The kitchen, great room, half bath and laundry are all on the main level. The upper and lower levels are reached by stairs.</p><p><mark class=\"ask\">Need from owner: step-free to the main deck? shower chair? anything else</mark></p>",
+       "html": "<p>The main level is wheelchair accessible, with a <strong>step-free entry</strong> from the driveway and accessible parking right at the front door.</p><p>Bedroom 4 (main level primary) has an accessible en suite with a <strong>zero-entry roll-in shower</strong>, built-in bench, grab bars, handheld shower and a <strong>roll-under vanity</strong>.</p><p>The kitchen, great room, half bath and laundry are all on the main level. The upper and lower levels are reached by stairs.</p>",
        "photo": "juniper-ridge-bath3.jpg"
       }
      ]
@@ -358,7 +354,7 @@
      "items": [
       {
        "title": "Propane Grill (Main Deck)",
-       "html": "<p>There is a propane gas grill on the covered <strong>main deck</strong>, next to the outdoor dining table for 8. Please follow the grill instructions carefully. Do not forget to close the valve when you're done, and please clean the grates after each use.</p><p><mark class=\"ask\">Need from owner: grill model, how to light it, tank or natural gas, spare tank location</mark></p>",
+       "html": "<p>There is a propane gas grill on the covered <strong>main deck</strong>, next to the outdoor dining table for 8. Please follow the grill instructions carefully. Do not forget to close the valve when you're done, and please clean the grates after each use.</p>",
        "photo": "juniper-ridge-deckdining.jpg"
       },
       {
@@ -380,22 +376,22 @@
      "items": [
       {
        "title": "Great Room Gas Fireplace",
-       "html": "<p>The 25-ft marble gas fireplace in the great room is propane. No wood or matches needed.</p><p><mark class=\"ask\">Need from owner: how to turn it on/off + where the remote is</mark></p><p>Please do not move the fire balls or adjust any settings on the fireplace itself.</p>",
+       "html": "<p>The 25-ft marble gas fireplace in the great room is propane. No wood or matches needed.</p><p>Please do not move the fire balls or adjust any settings on the fireplace itself.</p>",
        "photo": "juniper-ridge-fireplace.jpg"
       },
       {
        "title": "Deck Gas Fireplaces (Main + Lower Deck)",
-       "html": "<p>Both covered decks have a stacked stone gas fireplace with a 75\" Smart TV.</p><p><mark class=\"ask\">Need from owner: how to turn the deck fireplaces on/off</mark></p><p>Please turn the deck fireplaces off when you go inside or leave the home.</p>",
+       "html": "<p>Both covered decks have a stacked stone gas fireplace with a 75\" Smart TV.</p><p>Please turn the deck fireplaces off when you go inside or leave the home.</p>",
        "photo": "juniper-ridge-deckfireplace.jpg"
       },
       {
        "title": "Front Fire Pit",
-       "html": "<p>Out front, the brick fire pit is ringed by 8 Adirondack chairs. Perfect for s'mores and late nights under the stars.</p><p>Firewood: <mark class=\"ask\">Need from owner: is firewood provided + where is it stored?</mark></p><p>Please follow any burn bans, keep fires small, never leave a fire unattended, and make sure it is fully out before bed and before you leave.</p>",
+       "html": "<p>Out front, the brick fire pit is ringed by 8 Adirondack chairs. Perfect for s'mores and late nights under the stars.</p><p>Please follow any burn bans, keep fires small, never leave a fire unattended, and make sure it is fully out before bed and before you leave.</p>",
        "photo": "juniper-ridge-firepit.jpg"
       },
       {
        "title": "River Lot Fire Pit",
-       "html": "<p>Down at the river lot there is a second, <strong>guests-only fire pit</strong> with seating right on the Toccoa. See the <a href=\"#/info/river-access\">River Access</a> section for how to get there.</p><p><mark class=\"ask\">Need from owner: firewood at the river lot + any fire rules there</mark></p>",
+       "html": "<p>Down at the river lot there is a second, <strong>guests-only fire pit</strong> with seating right on the Toccoa. See the <a href=\"#/info/river-access\">River Access</a> section for how to get there.</p>",
        "photo": "juniper-ridge-riverlot.jpg"
       }
      ]
@@ -412,7 +408,7 @@
      "items": [
       {
        "title": "Hot Tub (Lower Deck)",
-       "html": "<p>The private <strong>7-person hot tub</strong> is on the covered lower deck, right outside the game room sliders. It is open 24/7 all year and is cleaned between stays.</p><p>Please be patient with the controls. Pressing too many buttons at once can put the hot tub into sleep mode, and it will not heat. When you arrive it may need a little time to come up to temperature. We recommend 101°F.</p><p><mark class=\"ask\">Need from owner: hot tub model, controls, lights + how the cover comes off</mark></p><p>Always put the cover back on when you're done. No bubbles, soaps or oils, and please do not raise the temperature above 102°F.</p>",
+       "html": "<p>The private <strong>7-person hot tub</strong> is on the covered lower deck, right outside the game room sliders. It is open 24/7 all year and is cleaned between stays.</p><p>Please be patient with the controls. Pressing too many buttons at once can put the hot tub into sleep mode, and it will not heat. When you arrive it may need a little time to come up to temperature. We recommend 101°F.</p><p>Always put the cover back on when you're done. No bubbles, soaps or oils, and please do not raise the temperature above 102°F.</p>",
        "photo": "juniper-ridge-hottub.jpg"
       }
      ]
@@ -429,7 +425,7 @@
      "items": [
       {
        "title": "Game Room Fun!",
-       "html": "<p>The lower level game room has a <strong>pool table</strong>, a <strong>Ms. Pac-Man/Galaga</strong> arcade, a <strong>Golden Tee</strong> golf arcade, a wet bar with a beverage fridge, and a leather sofa around a 75\" Smart TV. The sliders open right onto the hot tub deck.</p><p><mark class=\"ask\">Need from owner: how to turn the arcades on + where the pool cues are</mark></p><p>If anything is missing or broken, please let us know right away so we can order replacements.</p>",
+       "html": "<p>The lower level game room has a <strong>pool table</strong>, a <strong>Ms. Pac-Man/Galaga</strong> arcade, a <strong>Golden Tee</strong> golf arcade, a wet bar with a beverage fridge, and a leather sofa around a 75\" Smart TV. The sliders open right onto the hot tub deck.</p><p>If anything is missing or broken, please let us know right away so we can order replacements.</p>",
        "photo": "juniper-ridge-gameroom.jpg"
       },
       {
@@ -460,7 +456,7 @@
       },
       {
        "title": "Range + Oven",
-       "html": "<p>The kitchen has a <strong>6-burner gas range</strong> with a dual fuel oven, a KitchenAid fridge with ice maker and water, a dual-zone wine/beverage fridge, a built-in microwave and a dishwasher.</p><p><mark class=\"ask\">Need from owner: range/oven model + any tricks to using it</mark></p>",
+       "html": "<p>The kitchen has a <strong>6-burner gas range</strong> with a dual fuel oven, a KitchenAid fridge with ice maker and water, a dual-zone wine/beverage fridge, a built-in microwave and a dishwasher.</p>",
        "photo": "juniper-ridge-kitchen.jpg"
       },
       {
@@ -470,7 +466,7 @@
       },
       {
        "title": "Babies + Kids",
-       "html": "<p>A <strong>Pack 'n Play</strong> and a <strong>high chair</strong> are provided. <mark class=\"ask\">Need from owner: where the Pack 'n Play + high chair are stored</mark></p>"
+       "html": "<p>A <strong>Pack 'n Play</strong> and a <strong>high chair</strong> are provided.</p>"
       }
      ]
     }
@@ -503,21 +499,21 @@
      "items": [
       {
        "title": "Getting to the River Lot",
-       "html": "<p>Juniper Ridge comes with access to a <strong>river lot on the Toccoa River</strong>, about a <strong>1/4 mile</strong> from the house, across the Blue Ridge Scenic Railway tracks.</p><p><mark class=\"ask\">Need from owner: directions to the river lot, walk or drive, where to park + how to find our lot</mark></p><p>Please stop, look and listen before crossing the railroad tracks, and keep kids close.</p>",
+       "html": "<p>Juniper Ridge comes with access to a <strong>river lot on the Toccoa River</strong>, about a <strong>1/4 mile</strong> from the house, across the Blue Ridge Scenic Railway tracks.</p><p>Please stop, look and listen before crossing the railroad tracks, and keep kids close.</p>",
        "photo": "juniper-ridge-riverlot.jpg"
       },
       {
-       "title": "Guests-Only Fire Pit + Games",
-       "html": "<p>The river lot has a <strong>private fire pit</strong> with seating for 8, just for our guests.</p><p><mark class=\"ask\">Need from owner: what games/chairs are at the river lot + any storage box code</mark></p>"
+       "title": "Guests-Only Fire Pit",
+       "html": "<p>The river lot has a <strong>private fire pit</strong> with seating for 8, just for our guests.</p>"
       },
       {
        "title": "Community Pavilion, Gazebo + Lawn",
-       "html": "<p>Next to our lot, River Ridge has a covered <strong>picnic pavilion</strong>, an octagon <strong>gazebo with a swing</strong> and an open lawn. These are shared with the community, so please leave them clean for our neighbors.</p><p><mark class=\"ask\">Need from owner: river park hours, pavilion rules, restroom/trash at the river?</mark></p>",
+       "html": "<p>Next to our lot, River Ridge has a covered <strong>picnic pavilion</strong>, an octagon <strong>gazebo with a swing</strong> and an open lawn. These are shared with the community, so please leave them clean for our neighbors.</p>",
        "photo": "juniper-ridge-pavilion.jpg"
       },
       {
        "title": "Fishing, Wading + Tubing",
-       "html": "<p>The Toccoa is clear and shallow here, great for wading, trout fishing and tubing in summer. A Georgia fishing license is required for anyone 16 and older.</p><p>Water levels change when TVA releases water from Blue Ridge Dam. Check the release schedule before you go, and never go in alone.</p><p>Tube rentals and shuttles are available from local outfitters. See <strong>Water Activities</strong> in Explore the Area.</p><p><mark class=\"ask\">Need from owner: any tubes, life jackets or fishing gear provided? best put-in/take-out</mark></p>",
+       "html": "<p>The Toccoa is clear and shallow here, great for wading, trout fishing and tubing in summer. A Georgia fishing license is required for anyone 16 and older.</p><p>Water levels change when TVA releases water from Blue Ridge Dam. Check the release schedule before you go, and never go in alone.</p><p>Tube rentals and shuttles are available from local outfitters. See <strong>Water Activities</strong> in Explore the Area.</p>",
        "photo": "juniper-ridge-river.jpg"
       },
       {
@@ -544,12 +540,8 @@
       },
       {
        "title": "Lower Deck",
-       "html": "<p>The covered lower deck has the 7-person hot tub, a second stone gas fireplace with a 75\" Smart TV, wicker loveseats and rockers, a wall heater, an oversized ceiling fan and string lights.</p><p><mark class=\"ask\">Need from owner: switches for the deck heater, fan + string lights</mark></p>",
+       "html": "<p>The covered lower deck has the 7-person hot tub, a second stone gas fireplace with a 75\" Smart TV, wicker loveseats and rockers, a wall heater, an oversized ceiling fan and string lights.</p>",
        "photo": "juniper-ridge-lowerdeck.jpg"
-      },
-      {
-       "title": "Outdoor Games",
-       "html": "<p><mark class=\"ask\">Need from owner: what outdoor games there are + where they are stored</mark></p>"
       }
      ]
     }
@@ -565,7 +557,7 @@
      "items": [
       {
        "title": "Trash",
-       "html": "<p>Trash is collected after each guest checks out.</p><p><mark class=\"ask\">Need from owner: where trash goes, bear-proof cans?, pickup day, recycling</mark></p><p>Bears live in these mountains. Please never leave trash outside the cans, and keep the lids closed and latched.</p><p>The trash must be in a bag and in the can. Un-bagged trash left anywhere could result in an additional cleaning fee.</p>"
+       "html": "<p>Trash is collected after each guest checks out.</p><p>Bears live in these mountains. Please never leave trash outside the cans, and keep the lids closed and latched.</p><p>The trash must be in a bag and in the can. Un-bagged trash left anywhere could result in an additional cleaning fee.</p>"
       }
      ]
     }
@@ -581,7 +573,7 @@
      "items": [
       {
        "title": "TVs + Streaming",
-       "html": "<p>Every TV is a Smart TV, including the 75\" TVs in the great room, game room and on both decks. Log in to your own streaming accounts. Please log out before you leave.</p><p>The great room has a <strong>Sonos</strong> soundbar. <mark class=\"ask\">Need from owner: how to play music on the Sonos + which TVs have cable</mark></p>",
+       "html": "<p>Every TV is a Smart TV, including the 75\" TVs in the great room, game room and on both decks. Log in to your own streaming accounts. Please log out before you leave.</p><p>The great room has a <strong>Sonos</strong> soundbar.</p>",
        "photo": "juniper-ridge-tv.jpg"
       }
      ]
@@ -598,7 +590,7 @@
      "items": [
       {
        "title": "Heating / Cooling",
-       "html": "<p>When you arrive, the thermostat should be set somewhere between 70-74°F, but you can adjust if you need. Please keep windows and outside doors closed while the heat or A/C is running. We recommend about 72°F.</p><p><mark class=\"ask\">Need from owner: how many thermostats + where</mark></p>"
+       "html": "<p>When you arrive, the thermostat should be set somewhere between 70-74°F, but you can adjust if you need. Please keep windows and outside doors closed while the heat or A/C is running. We recommend about 72°F.</p>"
       }
      ]
     }
@@ -614,7 +606,7 @@
      "items": [
       {
        "title": "Bedrooms",
-       "html": "<ul><li><strong>Bedroom 1 (Upper Primary)</strong> - King bed, vaulted pine ceiling, 55\" Smart TV, private en suite (Bath 1)</li><li><strong>Bedroom 2 (Upper)</strong> - King bed, 42\" Smart TV, shares Bath 2</li><li><strong>Bedroom 3 (Upper)</strong> - Queen bed, shares Bath 2</li><li><strong>Bedroom 4 (Main Level Primary)</strong> - King bed, accessible, 55\" Smart TV, walk-in closet, private en suite (Bath 3)</li><li><strong>Bedroom 5 (Lower)</strong> - King bed, 55\" Smart TV, shares Bath 4</li><li><strong>Bedroom 6 (Lower Bunk Room)</strong> - 2 twin-over-twin bunks (sleeps 4), 42\" Smart TV, shares Bath 4</li></ul><p>Extra pillows and blankets: <mark class=\"ask\">Need from owner: where the extra pillows + blankets are</mark></p>",
+       "html": "<ul><li><strong>Bedroom 1 (Upper Primary)</strong> - King bed, vaulted pine ceiling, 55\" Smart TV, private en suite (Bath 1)</li><li><strong>Bedroom 2 (Upper)</strong> - King bed, 42\" Smart TV, shares Bath 2</li><li><strong>Bedroom 3 (Upper)</strong> - Queen bed, shares Bath 2</li><li><strong>Bedroom 4 (Main Level Primary)</strong> - King bed, accessible, 55\" Smart TV, walk-in closet, private en suite (Bath 3)</li><li><strong>Bedroom 5 (Lower)</strong> - King bed, 55\" Smart TV, shares Bath 4</li><li><strong>Bedroom 6 (Lower Bunk Room)</strong> - 2 twin-over-twin bunks (sleeps 4), 42\" Smart TV, shares Bath 4</li></ul>",
        "photo": "juniper-ridge-bed1.jpg"
       },
       {

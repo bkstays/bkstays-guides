@@ -11,7 +11,7 @@ QUESTIONS = []   # (section, question)
 
 def ask(section, q, shown=None):
     QUESTIONS.append((section, q))
-    return f'<mark class="ask">Need from owner: {shown or q}</mark>'
+    return ''   # unknowns are left out of the live guidebook (tracked in the owner questions doc)
 
 
 def item(title, html, photo=None, hidden=None, video=None):
@@ -27,7 +27,7 @@ def sec(sid, title, icon, items):
 
 
 def p(*xs):
-    return ''.join(f'<p>{x}</p>' for x in xs)
+    return ''.join(f'<p>{x.strip()}</p>' for x in xs if x and x.strip())
 
 
 IMG = lambda k: f'juniper-ridge-{k}.jpg'
@@ -50,16 +50,16 @@ ci['groups'][0]['items'] = [
     item('Driving Directions', p(
         '<strong>Address</strong>: 81 Whisper Creek Lane, Blue Ridge, GA 30513',
         'Juniper Ridge is in <strong>River Ridge on the Toccoa</strong>, a private gated community about 4 miles from downtown Blue Ridge. '
-        'Map apps can route you to the wrong neighborhood, so please follow these directions for the last few miles:',
+        'Map apps can route you to the wrong neighborhood, so please use the directions we send you before arrival.',
         ask('Directions', 'Turn-by-turn directions from downtown Blue Ridge (or GA-515) to the River Ridge gate, then from the gate to 81 Whisper Creek Lane, including any landmarks or wrong turns map apps make.',
             'turn-by-turn directions from Blue Ridge to the gate and from the gate to the house'),
         'Roads inside the community are gravel. Please drive slowly.'), IMG('gate')),
     item('Gate Code', p(
-        'River Ridge is a gated community. Your gate code is:',
+        'River Ridge is a gated community. Your gate code is sent to you before arrival.',
         ask('Gate', 'Gate code for River Ridge on the Toccoa, how the keypad works (enter code then #?), and whether it ever changes.', 'gate code + how the keypad works'),
         'Please do not share the gate code outside your group.')),
     item('Access Codes / Instructions', p(
-        'Juniper Ridge has self check-in through the smart lock on the front door. Your door code is:',
+        'Juniper Ridge has self check-in through the smart lock on the front door. Your door code is sent to you before arrival.',
         ask('Door', 'Front door smart lock brand/model, whether Hospitable can manage it, and how to lock it from outside (button or keypad).', 'front door lock model + how to lock it'),
         'Please make sure all exterior doors are locked whenever you leave.',
         '* If for some reason the code doesn\'t work please call us at <a href="tel:+17752578297">775-257-8297 (775-BKSTAYS)</a>. '
@@ -67,8 +67,7 @@ ci['groups'][0]['items'] = [
     item('Parking + EV Charger', p(
         'The driveway fits up to <strong>4 vehicles</strong>, right at the front entry. Please don\'t park on the street or on community roads.',
         'There is an <strong>EV charger</strong> in the driveway for guest use. '
-        + ask('Parking', 'EV charger type (Level 2? Tesla or J1772 plug?), where it is, any app/account needed, and is charging free for guests?', 'EV charger type, plug, location + any app needed'),
-        'Trailers, boats and RVs: ' + ask('Parking', 'Are trailers, boats or RVs allowed in the driveway or anywhere in River Ridge?', 'are trailers/boats/RVs allowed?')), IMG('driveway')),
+        + ask('Parking', 'EV charger type (Level 2? Tesla or J1772 plug?), where it is, any app/account needed, and is charging free for guests?', 'EV charger type, plug, location + any app needed')), IMG('driveway')),
 ] + early
 sections['check-in-arrival'] = ci
 
@@ -102,7 +101,8 @@ for it in rules['groups'][0]['items']:
     elif t == 'Septic and Plumbing':
         it['html'] = it['html'] + p(ask('Plumbing', 'Is the home on septic or county sewer?', 'septic or sewer?'))
     elif t == 'Garbage Disposal':
-        it['html'] = p(ask('Kitchen', 'Is there a garbage disposal in the kitchen sink? (If not, we\'ll use our standard "liquids only" rule.)', 'is there a garbage disposal?'))
+        ask('Kitchen', 'Is there a garbage disposal in the kitchen sink? (If not, we\'ll use our standard "liquids only" rule.)')
+        continue
     elif t == 'Trash':
         continue   # covered in its own Trash tile
     new.append(it)
@@ -121,12 +121,10 @@ rules['groups'][0]['items'] = new
 sections['rules'] = rules
 
 # ---------- The Home ----------
+ask('Wi-Fi', 'Wi-Fi network name(s) and password(s). Is there a separate network for the TVs/devices that guests should not use?')
 sections['wifi'] = sec('wifi', 'WiFi / Internet Details', 'wifi', [item('Wi-Fi / Internet Details', p(
-    'There is free 1 Gig Wi-Fi throughout the home. The details are:',
-    'Wi-Fi Name: ' + ask('Wi-Fi', 'Wi-Fi network name(s) and password(s). Is there a separate network for the TVs/devices that guests should not use?', 'network name') + '<br>'
-    'Password: ' + ask('Wi-Fi', None or 'Wi-Fi password', 'password'),
+    'There is free 1 Gig Wi-Fi throughout the home.',
     'The service is provided for your enjoyment but you are responsible for safe and appropriate use and complying with all laws. If there is any loss of service please contact us.'))])
-QUESTIONS.pop()  # password is part of the same Wi-Fi question
 
 sections['accessibility'] = sec('accessibility', 'Accessibility', 'accessibility', [item('Accessible Main Level', p(
     'The main level is wheelchair accessible, with a <strong>step-free entry</strong> from the driveway and accessible parking right at the front door.',
@@ -153,7 +151,6 @@ sections['fireplace-firepit'] = sec('fireplace-firepit', 'Fireplaces + Fire Pits
         'Please turn the deck fireplaces off when you go inside or leave the home.'), IMG('deckfireplace')),
     item('Front Fire Pit', p(
         'Out front, the brick fire pit is ringed by 8 Adirondack chairs. Perfect for s\'mores and late nights under the stars.',
-        'Firewood: ' + ask('Fire pits', 'Is firewood provided? Where is it stored? Fire starters/lighter? Is there a s\'mores basket guests can use?', 'is firewood provided + where is it stored?'),
         'Please follow any burn bans, keep fires small, never leave a fire unattended, and make sure it is fully out before bed and before you leave.'), IMG('firepit')),
     item('River Lot Fire Pit', p(
         'Down at the river lot there is a second, <strong>guests-only fire pit</strong> with seating right on the Toccoa. See the <a href="#/info/river-access">River Access</a> section for how to get there.',
@@ -197,7 +194,7 @@ sections['river-access'] = sec('river-access', 'River Access + River Park', 'wav
         'Juniper Ridge comes with access to a <strong>river lot on the Toccoa River</strong>, about a <strong>1/4 mile</strong> from the house, across the Blue Ridge Scenic Railway tracks.',
         ask('River', 'Exact directions from the house to the river lot (walk or drive?), where to park at the river, and how to spot which lot is ours (sign/number).', 'directions to the river lot, walk or drive, where to park + how to find our lot'),
         'Please stop, look and listen before crossing the railroad tracks, and keep kids close.'), IMG('riverlot')),
-    item('Guests-Only Fire Pit + Games', p(
+    item('Guests-Only Fire Pit', p(
         'The river lot has a <strong>private fire pit</strong> with seating for 8, just for our guests.',
         ask('River', 'What games/chairs are kept at the river lot, and is anything locked up (storage box + code)?', 'what games/chairs are at the river lot + any storage box code'))),
     item('Community Pavilion, Gazebo + Lawn', p(
@@ -219,8 +216,8 @@ sections['outdoor-games-fun'] = sec('outdoor-games-fun', 'Decks + Outdoor Spaces
     item('Lower Deck', p(
         'The covered lower deck has the 7-person hot tub, a second stone gas fireplace with a 75" Smart TV, wicker loveseats and rockers, a wall heater, an oversized ceiling fan and string lights.',
         ask('Decks', 'How do the lower deck wall heater, ceiling fan and string lights turn on (switch locations)?', 'switches for the deck heater, fan + string lights')), IMG('lowerdeck')),
-    item('Outdoor Games', p(ask('Decks', 'What outdoor games are at the home (cornhole, giant Jenga, etc.) and where are they stored?', 'what outdoor games there are + where they are stored'))),
 ])
+ask('Decks', 'What outdoor games are at the home (cornhole, giant Jenga, etc.) and where are they stored?')
 
 sections['trash'] = sec('trash', 'Trash + Recycling', 'trash-2', [item('Trash', p(
     'Trash is collected after each guest checks out.',
@@ -245,7 +242,7 @@ sections['bedrooms'] = sec('bedrooms', 'Bedrooms + Bathrooms', 'bed-double', [
          '<li><strong>Bedroom 4 (Main Level Primary)</strong> - King bed, accessible, 55" Smart TV, walk-in closet, private en suite (Bath 3)</li>'
          '<li><strong>Bedroom 5 (Lower)</strong> - King bed, 55" Smart TV, shares Bath 4</li>'
          '<li><strong>Bedroom 6 (Lower Bunk Room)</strong> - 2 twin-over-twin bunks (sleeps 4), 42" Smart TV, shares Bath 4</li></ul>'
-         + p('Extra pillows and blankets: ' + ask('Bedrooms', 'Where are the extra pillows, blankets and linens kept? Is there a sofa bed or air mattress?', 'where the extra pillows + blankets are')), IMG('bed1')),
+         + '', IMG('bed1')),
     item('Bathrooms', '<ul>'
          '<li><strong>Bath 1 (Upper, Bedroom 1 en suite)</strong> - soaking tub, walk-in shower, towel warmer</li>'
          '<li><strong>Bath 2 (Upper, Bedrooms 2 + 3)</strong> - tub/shower combo</li>'
