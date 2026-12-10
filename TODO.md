@@ -17,12 +17,12 @@
 - [x] Hospitable "Allow children" is off (rule: children allowed everywhere)
 - [x] Website page for Shanty Creek Chalet (live at bkstays.com/shanty-creek-chalet/)
 
-- [ ] Hospitable Direct: add Shanty to the booking widget (Reserve showed "no published Direct site") and to the search widget
+- [x] Hospitable Direct: Shanty widget works + URL set (checkout tested Dec 10)
 - [x] Website gallery: matches Airbnb (81 photos, synced Dec 8)
 
 ## Juniper Ridge
 - [ ] Owner answers for the 33 highlighted guidebook items (questions doc sent to owner)
-- [ ] Hospitable Direct: add Juniper Ridge to the booking widget + search widget
+- [x] Hospitable Direct: Juniper Ridge added to the www.bkstays.com site (URL set, checkout tested Dec 10)
 - [ ] Set guidebook link in Hospitable (bkstays.com/juniper-ridge/guidebook/)
 - [ ] Listing text: bunk room "shares Bathroom 4 with bedroom 4" should be bedroom 5
 - [ ] Calendar blocked Dec 10 - Jan 2 (first open night Jan 3)
