@@ -20,6 +20,13 @@
 - [ ] Hospitable Direct: add Shanty to the booking widget (Reserve showed "no published Direct site") and to the search widget
 - [x] Website gallery: matches Airbnb (81 photos, synced Dec 8)
 
+## Juniper Ridge
+- [ ] Owner answers for the 33 highlighted guidebook items (questions doc sent to owner)
+- [ ] Hospitable Direct: add Juniper Ridge to the booking widget + search widget
+- [ ] Set guidebook link in Hospitable (bkstays.com/juniper-ridge/guidebook/)
+- [ ] Listing text: bunk room "shares Bathroom 4 with bedroom 4" should be bedroom 5
+- [ ] Calendar blocked Dec 10 - Jan 2 (first open night Jan 3)
+
 ## Later: compliance pass (all homes)
 - [ ] Full listing analysis against the new Airbnb rules (from 20 Nov 2026)
 - [ ] House rules on every listing (e.g. Cherry Log mentions "$500 fine"; rule is loss of security deposit)
