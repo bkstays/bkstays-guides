@@ -50,7 +50,7 @@ ci['groups'][0]['items'] = [
     item('Driving Directions', p(
         '<strong>Address</strong>: 81 Whisper Creek Lane, Blue Ridge, GA 30513',
         'Juniper Ridge is in <strong>River Ridge on the Toccoa</strong>, a private gated community about 4 miles from downtown Blue Ridge. '
-        'Map apps can route you to the wrong neighborhood, so please use the directions we send you before arrival.',
+        'Some map apps send guests to the wrong neighborhood. Use the full address above, and if you end up anywhere other than the River Ridge gate, call or text us at <a href="tel:+17752578297">775-257-8297</a>.',
         ask('Directions', 'Turn-by-turn directions from downtown Blue Ridge (or GA-515) to the River Ridge gate, then from the gate to 81 Whisper Creek Lane, including any landmarks or wrong turns map apps make.',
             'turn-by-turn directions from Blue Ridge to the gate and from the gate to the house'),
         'Roads inside the community are gravel. Please drive slowly.'), IMG('gate')),
@@ -106,7 +106,9 @@ for it in rules['groups'][0]['items']:
         ask('Kitchen', 'Is there a garbage disposal in the kitchen sink? (If not, we\'ll use our standard "liquids only" rule.)')
         continue
     elif t == 'Trash':
-        continue   # covered in its own Trash tile
+        it['html'] = p('Please bag all trash and break down any cardboard before it goes in the outdoor bins. <strong>No loose trash</strong>, please.',
+                       'Bears live in these mountains, so never leave trash or food outside, and keep the bin lids closed.',
+                       'Un-bagged trash left anywhere could result in an additional cleaning fee.')
     new.append(it)
 new += [
     item('River Lot + Railroad Safety', p(
@@ -119,6 +121,8 @@ new += [
         ask('HOA', 'River Ridge HOA rules guests must follow (quiet hours, speed limit, river park hours, golf carts/ATVs, fireworks, fishing rules, anything else).', 'River Ridge HOA rules for guests'))),
     item('Quiet Hours', p('Quiet hours are <strong>10:00 PM to 8:00 AM</strong>. Please keep outdoor noise and music low, especially on the decks, at the fire pits and at the river.')),
 ]
+new.append(item('Parking Rules', p('The driveway fits up to <strong>4 vehicles</strong>. Please park only in the driveway. Parking on the street or on community roads is not permitted, and please never block neighbors, mailboxes or roadways.')))
+new.sort(key=lambda x: x['title'].lower())
 rules['groups'][0]['items'] = new
 sections['rules'] = rules
 
@@ -137,17 +141,16 @@ sections['accessibility'] = sec('accessibility', 'Accessibility', 'accessibility
 
 sections['bbq-grill'] = sec('bbq-grill', 'BBQ Grill + Propane', 'flame', [
     item('Propane Grill (Main Deck)', p(
-        'There is a propane gas grill on the covered <strong>main deck</strong>, next to the outdoor dining table for 8. Please follow the grill instructions carefully. '
-        'Do not forget to close the valve when you\'re done, and please clean the grates after each use.',
+        'There is a gas grill on the covered <strong>main deck</strong>, next to the outdoor dining table for 8. '
+        'Please turn it off completely when you\'re done, and clean the grates after each use.',
         ask('Grill', 'Grill brand/model, how to light it (igniter or match), and where the propane tank is (on the grill or a spare stored somewhere?). Is it natural gas or a tank?', 'grill model, how to light it, tank or natural gas, spare tank location')), IMG('deckdining')),
-    copy.deepcopy(S['bbq-grill']['groups'][0]['items'][1]),
 ])
 
 sections['fireplace-firepit'] = sec('fireplace-firepit', 'Fireplaces + Fire Pits', 'flame-kindling', [
     item('Great Room Gas Fireplace', p(
         'The 25-ft marble gas fireplace in the great room is propane. No wood or matches needed.',
         ask('Fireplaces', 'Great room fireplace: how to turn it on/off (remote, wall switch or app), where the remote lives, and any seasonal months it is available.', 'how to turn it on/off + where the remote is'),
-        'Please do not move the fire balls or adjust any settings on the fireplace itself.'), IMG('fireplace')),
+        'Please turn it off before bed and whenever you leave the home.'), IMG('fireplace')),
     item('Deck Gas Fireplaces (Main + Lower Deck)', p(
         'Both covered decks have a stacked stone gas fireplace with a 75" Smart TV.',
         ask('Fireplaces', 'Main deck + lower deck fireplaces: how to turn each on/off, any timer, and should guests turn them off when they go inside?', 'how to turn the deck fireplaces on/off'),
@@ -228,7 +231,7 @@ ask('Decks', 'What outdoor games are at the home (cornhole, giant Jenga, etc.) a
 sections['trash'] = sec('trash', 'Trash + Recycling', 'trash-2', [item('Trash', p(
     'Trash is collected after each guest checks out.',
     ask('Trash', 'Where do guests put trash (cans at the house? community dumpster?), are the cans bear-proof/locking, is there a pickup day guests need to know about, and is there recycling?', 'where trash goes, bear-proof cans?, pickup day, recycling'),
-    'Bears live in these mountains. Please never leave trash outside the cans, and keep the lids closed and latched.',
+    'Bears live in these mountains. Please never leave trash outside the cans, and keep the lids closed.',
     'The trash must be in a bag and in the can. Un-bagged trash left anywhere could result in an additional cleaning fee.'))])
 
 sections['tv-streaming'] = sec('tv-streaming', 'TVs + Streaming + Sonos', 'tv', [item('TVs + Streaming', p(

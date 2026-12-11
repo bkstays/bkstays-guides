@@ -171,7 +171,7 @@
      "items": [
       {
        "title": "Driving Directions",
-       "html": "<p><strong>Address</strong>: 81 Whisper Creek Lane, Blue Ridge, GA 30513</p><p>Juniper Ridge is in <strong>River Ridge on the Toccoa</strong>, a private gated community about 4 miles from downtown Blue Ridge. Map apps can route you to the wrong neighborhood, so please use the directions we send you before arrival.</p><p>Roads inside the community are gravel. Please drive slowly.</p>",
+       "html": "<p><strong>Address</strong>: 81 Whisper Creek Lane, Blue Ridge, GA 30513</p><p>Juniper Ridge is in <strong>River Ridge on the Toccoa</strong>, a private gated community about 4 miles from downtown Blue Ridge. Some map apps send guests to the wrong neighborhood. Use the full address above, and if you end up anywhere other than the River Ridge gate, call or text us at <a href=\"tel:+17752578297\">775-257-8297</a>.</p><p>Roads inside the community are gravel. Please drive slowly.</p>",
        "photo": "juniper-ridge-gate.jpg"
       },
       {
@@ -251,6 +251,10 @@
        "html": "<p>The minimum age requirement to book is 25 years of age. The home is child friendly, but not childproof, and may not be suitable for infants or children without adult supervision.</p>"
       },
       {
+       "title": "Community Rules (River Ridge)",
+       "html": "<p>River Ridge on the Toccoa is a private community. Please be respectful of our neighbors, keep noise down outdoors, and drive slowly on the gravel roads.</p>"
+      },
+      {
        "title": "Confetti / Glitter",
        "html": "<p><strong>No Confetti or Glitter</strong><br>We understand that special occasions call for celebration - and sometimes decorations! However, confetti and glitter are extremely difficult to clean and can cause damage to furniture and floors. Any evidence of confetti or glitter left behind will incur additional cleaning fees. Please celebrate responsibly and help us keep the home in great condition - no confetti or glitter, please.</p>"
       },
@@ -276,12 +280,24 @@
        "html": "<p>This home has a maximum occupancy of <strong>14 person(s)</strong>, and no more than 14 people may be on the property at any time. Occupancy is set by square footage, bedroom count and septic capacity.</p><p>Please contact us before arrival if you'd like to request additional guests. Unapproved guests or exceeding the occupancy limit <strong>will result in the loss of your security deposit</strong> and may lead to immediate eviction without refund.</p>"
       },
       {
+       "title": "Parking Rules",
+       "html": "<p>The driveway fits up to <strong>4 vehicles</strong>. Please park only in the driveway. Parking on the street or on community roads is not permitted, and please never block neighbors, mailboxes or roadways.</p>"
+      },
+      {
        "title": "Pet Policy - No Pets",
        "html": "<p>We love animals but we chose to make this home pet-free due to many people being allergic. We have a strict No Pet Policy. Only registered service animals are allowed, and you must notify us beforehand so we can take proper cleaning measures. An undisclosed pet <strong>will result in the loss of your security deposit</strong>.</p>"
       },
       {
+       "title": "Quiet Hours",
+       "html": "<p>Quiet hours are <strong>10:00 PM to 8:00 AM</strong>. Please keep outdoor noise and music low, especially on the decks, at the fire pits and at the river.</p>"
+      },
+      {
        "title": "Reservation Adjustments",
        "html": "<p>If you need to make any change in your stay, for example, regarding the number of guests, bringing a service animal or anything at all, please let us know ahead of time so we can accommodate you. However, if you do not disclose any changes, like an animal or extra guests (above max occupancy) you could be subject to a reservation cancellation without refund. </p>"
+      },
+      {
+       "title": "River Lot + Railroad Safety",
+       "html": "<p>The river lot is across the <strong>Blue Ridge Scenic Railway</strong> tracks. Trains run on a schedule, so please stop, look and listen before crossing, and keep children close to you near the tracks and the river at all times.</p><p>Never walk, sit or play on the tracks or the railroad bridge. The Toccoa is cold and the current can be stronger than it looks, especially after rain or when TVA is releasing water from the dam. There is no lifeguard, so swim, wade and tube at your own risk.</p>"
       },
       {
        "title": "Security Camera",
@@ -296,16 +312,8 @@
        "html": "<p>Smoking of any kind (cigarettes, cigars, pipes, vaping, e-cigarettes, marijuana or other drugs) is not allowed anywhere on the property, indoors or outdoors, unless you have our written permission in advance.</p><p>Evidence of smoking, including smoke odor, ash, butts, paraphernalia or related trash left inside or outside the home, <strong>will result in the loss of your security deposit</strong>, plus the cost of odor removal and cleaning, and may result in eviction without refund.</p>"
       },
       {
-       "title": "River Lot + Railroad Safety",
-       "html": "<p>The river lot is across the <strong>Blue Ridge Scenic Railway</strong> tracks. Trains run on a schedule, so please stop, look and listen before crossing, and keep children close to you near the tracks and the river at all times.</p><p>Never walk, sit or play on the tracks or the railroad bridge. The Toccoa is cold and the current can be stronger than it looks, especially after rain or when TVA is releasing water from the dam. There is no lifeguard, so swim, wade and tube at your own risk.</p>"
-      },
-      {
-       "title": "Community Rules (River Ridge)",
-       "html": "<p>River Ridge on the Toccoa is a private community. Please be respectful of our neighbors, keep noise down outdoors, and drive slowly on the gravel roads.</p>"
-      },
-      {
-       "title": "Quiet Hours",
-       "html": "<p>Quiet hours are <strong>10:00 PM to 8:00 AM</strong>. Please keep outdoor noise and music low, especially on the decks, at the fire pits and at the river.</p>"
+       "title": "Trash",
+       "html": "<p>Please bag all trash and break down any cardboard before it goes in the outdoor bins. <strong>No loose trash</strong>, please.</p><p>Bears live in these mountains, so never leave trash or food outside, and keep the bin lids closed.</p><p>Un-bagged trash left anywhere could result in an additional cleaning fee.</p>"
       }
      ]
     }
@@ -354,13 +362,8 @@
      "items": [
       {
        "title": "Propane Grill (Main Deck)",
-       "html": "<p>There is a propane gas grill on the covered <strong>main deck</strong>, next to the outdoor dining table for 8. Please follow the grill instructions carefully. Do not forget to close the valve when you're done, and please clean the grates after each use.</p>",
+       "html": "<p>There is a gas grill on the covered <strong>main deck</strong>, next to the outdoor dining table for 8. Please turn it off completely when you're done, and clean the grates after each use.</p>",
        "photo": "juniper-ridge-deckdining.jpg"
-      },
-      {
-       "title": "Propane Tank(s)",
-       "html": "<p>We try to keep a full propane tank (and an extra one) at the home. Most of the time we can get them swapped out before check in. Unfortunately, that's not always possible. We apologize if you did not find a full propane tank upon arrival!</p><p>We can try and coordinate another person to deliver you a new tank, but their availability might not be immediate. If you need something quick, we recommend running to the store and exchanging the empty one(s) or a new one - and yes of course we would be happy to reimburse you for the tank and your trouble! Just let us know. Thank You.</p>",
-       "photo": "05f49508259ad5443ec6e6d70501e8b4.jpg"
       }
      ]
     }
@@ -376,7 +379,7 @@
      "items": [
       {
        "title": "Great Room Gas Fireplace",
-       "html": "<p>The 25-ft marble gas fireplace in the great room is propane. No wood or matches needed.</p><p>Please do not move the fire balls or adjust any settings on the fireplace itself.</p>",
+       "html": "<p>The 25-ft marble gas fireplace in the great room is propane. No wood or matches needed.</p><p>Please turn it off before bed and whenever you leave the home.</p>",
        "photo": "juniper-ridge-fireplace.jpg"
       },
       {
@@ -557,7 +560,7 @@
      "items": [
       {
        "title": "Trash",
-       "html": "<p>Trash is collected after each guest checks out.</p><p>Bears live in these mountains. Please never leave trash outside the cans, and keep the lids closed and latched.</p><p>The trash must be in a bag and in the can. Un-bagged trash left anywhere could result in an additional cleaning fee.</p>"
+       "html": "<p>Trash is collected after each guest checks out.</p><p>Bears live in these mountains. Please never leave trash outside the cans, and keep the lids closed.</p><p>The trash must be in a bag and in the can. Un-bagged trash left anywhere could result in an additional cleaning fee.</p>"
       }
      ]
     }
