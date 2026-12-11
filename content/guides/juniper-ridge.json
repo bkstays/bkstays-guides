@@ -176,11 +176,11 @@
       },
       {
        "title": "Gate Code",
-       "html": "<p>River Ridge is a gated community. Your gate code is sent to you before arrival.</p><p>Please do not share the gate code outside your group.</p>"
+       "html": "<p>River Ridge is a gated community. Your gate code is:</p><p><strong>655229</strong></p><p>Please do not share the gate code outside your group.</p>"
       },
       {
        "title": "Access Codes / Instructions",
-       "html": "<p>Juniper Ridge has self check-in through the <strong>Schlage smart lock</strong> on the front door. Your door code is:</p><p><strong>1552</strong></p><p>Please make sure all exterior doors are locked whenever you leave.</p><p>* If for some reason the code doesn't work please call us at <a href=\"tel:+17752578297\">775-257-8297 (775-BKSTAYS)</a>.</p>",
+       "html": "<p>Juniper Ridge has self check-in through the <strong>smart lock</strong> on the front door. Your door code is:</p><p><strong>1552</strong></p><p>Please make sure all exterior doors are locked whenever you leave.</p><p>* If for some reason the code doesn't work please call us at <a href=\"tel:+17752578297\">775-257-8297 (775-BKSTAYS)</a>.</p>",
        "photo": "juniper-ridge-entry.jpg"
       },
       {
@@ -386,12 +386,12 @@
       },
       {
        "title": "Front Fire Pit",
-       "html": "<p>Out front, the brick fire pit is ringed by 8 Adirondack chairs. Perfect for s'mores and late nights under the stars.</p><p>Please follow any burn bans, keep fires small, never leave a fire unattended, and make sure it is fully out before bed and before you leave.</p>",
+       "html": "<p>Out front, the brick fire pit is ringed by 8 Adirondack chairs. Perfect for s'mores and late nights under the stars.</p><p><strong>Firewood is not provided</strong>, so please bring your own or pick some up in town.</p><p>Please follow any burn bans, keep fires small, never leave a fire unattended, and make sure it is fully out before bed and before you leave.</p>",
        "photo": "juniper-ridge-firepit.jpg"
       },
       {
        "title": "River Lot Fire Pit",
-       "html": "<p>Down at the river lot there is a second, <strong>guests-only fire pit</strong> with seating right on the Toccoa. See the <a href=\"#/info/river-access\">River Access</a> section for how to get there.</p>",
+       "html": "<p>Down at the river lot there is a second, <strong>guests-only fire pit</strong> with seating right on the Toccoa. See the <a href=\"#/info/river-access\">River Access</a> section for how to get there.</p><p>Firewood is not provided, so please bring your own down to the river.</p>",
        "photo": "juniper-ridge-riverlot.jpg"
       }
      ]

@@ -21,11 +21,16 @@
 - [x] Website gallery: matches Airbnb (81 photos, synced Dec 8)
 
 ## Juniper Ridge
-- [ ] Owner answers (questions doc) -> add to guidebook: Wi-Fi name/password, gate code + directions, door lock, EV charger, firewood, hot tub + fireplace controls, river lot directions, trash, thermostats, etc. Guidebook is live without them.
-- [x] Hospitable Direct: Juniper Ridge added to the www.bkstays.com site (URL set, checkout tested Dec 10)
-- [ ] Set guidebook link in Hospitable (bkstays.com/juniper-ridge/guidebook/)
+- [ ] New front door lock: after install, update the door code in the guidebook (currently 1552)
+- [ ] Hot tub + fireplace instructions (Brandon to add)
+- [ ] Outdoor games: TBD
+- [ ] River Ridge HOA rules: TBD
+- [ ] EV charger details: TBD
+- [ ] Trash day + bin location + recycling: TBD (Brandon to add)
+- [x] Gate code (655229), Wi-Fi, Nest thermostats, river lot, quiet hours 10-8, no firewood: in guidebook
+- [x] Smoking: no smoking anywhere, same as all homes
 - [ ] Listing text: bunk room "shares Bathroom 4 with bedroom 4" should be bedroom 5
-- [ ] Calendar blocked Dec 10 - Jan 2 (first open night Jan 3)
+- [x] Hospitable Direct: Juniper Ridge added to the www.bkstays.com site (URL set, checkout tested Dec 10)
 
 ## Later: compliance pass (all homes)
 - [ ] Full listing analysis against the new Airbnb rules (from 20 Nov 2026)

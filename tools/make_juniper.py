@@ -55,11 +55,12 @@ ci['groups'][0]['items'] = [
             'turn-by-turn directions from Blue Ridge to the gate and from the gate to the house'),
         'Roads inside the community are gravel. Please drive slowly.'), IMG('gate')),
     item('Gate Code', p(
-        'River Ridge is a gated community. Your gate code is sent to you before arrival.',
+        'River Ridge is a gated community. Your gate code is:',
+        '<strong>655229</strong>',
         ask('Gate', 'Gate code for River Ridge on the Toccoa, how the keypad works (enter code then #?), and whether it ever changes.', 'gate code + how the keypad works'),
         'Please do not share the gate code outside your group.')),
     item('Access Codes / Instructions', p(
-        'Juniper Ridge has self check-in through the <strong>Schlage smart lock</strong> on the front door. Your door code is:',
+        'Juniper Ridge has self check-in through the <strong>smart lock</strong> on the front door. Your door code is:',
         '<strong>1552</strong>',
         ask('Door', 'Front door smart lock brand/model, whether Hospitable can manage it, and how to lock it from outside (button or keypad).', 'front door lock model + how to lock it'),
         'Please make sure all exterior doors are locked whenever you leave.',
@@ -153,9 +154,11 @@ sections['fireplace-firepit'] = sec('fireplace-firepit', 'Fireplaces + Fire Pits
         'Please turn the deck fireplaces off when you go inside or leave the home.'), IMG('deckfireplace')),
     item('Front Fire Pit', p(
         'Out front, the brick fire pit is ringed by 8 Adirondack chairs. Perfect for s\'mores and late nights under the stars.',
+        '<strong>Firewood is not provided</strong>, so please bring your own or pick some up in town.',
         'Please follow any burn bans, keep fires small, never leave a fire unattended, and make sure it is fully out before bed and before you leave.'), IMG('firepit')),
     item('River Lot Fire Pit', p(
         'Down at the river lot there is a second, <strong>guests-only fire pit</strong> with seating right on the Toccoa. See the <a href="#/info/river-access">River Access</a> section for how to get there.',
+        'Firewood is not provided, so please bring your own down to the river.',
         ask('Fire pits', 'River lot fire pit: is firewood kept there or do guests bring it down? Any community rules about fires at the river?', 'firewood at the river lot + any fire rules there')), IMG('riverlot')),
 ])
 
