@@ -180,7 +180,7 @@
       },
       {
        "title": "Access Codes / Instructions",
-       "html": "<p>Juniper Ridge has self check-in through the smart lock on the front door. Your door code is sent to you before arrival.</p><p>Please make sure all exterior doors are locked whenever you leave.</p><p>* If for some reason the code doesn't work please call us at <a href=\"tel:+17752578297\">775-257-8297 (775-BKSTAYS)</a>.</p>",
+       "html": "<p>Juniper Ridge has self check-in through the <strong>Schlage smart lock</strong> on the front door. Your door code is:</p><p><strong>1552</strong></p><p>Please make sure all exterior doors are locked whenever you leave.</p><p>* If for some reason the code doesn't work please call us at <a href=\"tel:+17752578297\">775-257-8297 (775-BKSTAYS)</a>.</p>",
        "photo": "juniper-ridge-entry.jpg"
       },
       {
@@ -305,7 +305,7 @@
       },
       {
        "title": "Quiet Hours",
-       "html": "<p>Quiet hours are <strong>10:00 PM to 7:00 AM</strong>. Please keep outdoor noise and music low, especially on the decks, at the fire pits and at the river.</p>"
+       "html": "<p>Quiet hours are <strong>10:00 PM to 8:00 AM</strong>. Please keep outdoor noise and music low, especially on the decks, at the fire pits and at the river.</p>"
       }
      ]
     }
@@ -321,7 +321,7 @@
      "items": [
       {
        "title": "Wi-Fi / Internet Details",
-       "html": "<p>There is free 1 Gig Wi-Fi throughout the home.</p><p>The service is provided for your enjoyment but you are responsible for safe and appropriate use and complying with all laws. If there is any loss of service please contact us.</p>"
+       "html": "<p>There is free 1 Gig Wi-Fi throughout the home, with extenders in the great room and the upper primary bedroom. The details are:</p><p>Wi-Fi Name: <strong>Juniper Ridge</strong><br>Password: <strong>Teetimeblueridge23</strong></p><p>The service is provided for your enjoyment but you are responsible for safe and appropriate use and complying with all laws. If there is any loss of service please contact us.</p>"
       }
      ]
     }
@@ -499,12 +499,12 @@
      "items": [
       {
        "title": "Getting to the River Lot",
-       "html": "<p>Juniper Ridge comes with access to a <strong>river lot on the Toccoa River</strong>, about a <strong>1/4 mile</strong> from the house, across the Blue Ridge Scenic Railway tracks.</p><p>Please stop, look and listen before crossing the railroad tracks, and keep kids close.</p>",
+       "html": "<p>Juniper Ridge comes with access to a <strong>river lot on the Toccoa River</strong>, about a <strong>1/4 mile</strong> from the house, across the Blue Ridge Scenic Railway tracks. You can drive down, or walk it for a little workout.</p><p>Down by the water there is a level play area with a swing and a pergola.</p><p>Please stop, look and listen before crossing the railroad tracks, and keep kids close.</p>",
        "photo": "juniper-ridge-riverlot.jpg"
       },
       {
        "title": "Guests-Only Fire Pit",
-       "html": "<p>The river lot has a <strong>private fire pit</strong> with seating for 8, just for our guests.</p>"
+       "html": "<p>The river lot has a <strong>private fire pit</strong> with 8 chairs, just for Juniper Ridge guests.</p>"
       },
       {
        "title": "Community Pavilion, Gazebo + Lawn",
@@ -573,7 +573,7 @@
      "items": [
       {
        "title": "TVs + Streaming",
-       "html": "<p>Every TV is a Smart TV, including the 75\" TVs in the great room, game room and on both decks. Log in to your own streaming accounts. Please log out before you leave.</p><p>The great room has a <strong>Sonos</strong> soundbar.</p>",
+       "html": "<p>Every TV is a Smart TV, including the 75\" TVs in the great room, game room and on both decks. The great room and game room TVs also have cable. For everything else, log in to your own streaming accounts. Please log out before you leave.</p><p>The great room has a <strong>Sonos</strong> soundbar.</p>",
        "photo": "juniper-ridge-tv.jpg"
       }
      ]
@@ -590,7 +590,11 @@
      "items": [
       {
        "title": "Heating / Cooling",
-       "html": "<p>When you arrive, the thermostat should be set somewhere between 70-74°F, but you can adjust if you need. Please keep windows and outside doors closed while the heat or A/C is running. We recommend about 72°F.</p>"
+       "html": "<p>The home has heat pump heating and cooling, with a <strong>Nest thermostat on each level</strong> (3 total). When you arrive, the thermostat should be set somewhere between 70-74°F, but you can adjust if you need. Please keep windows and outside doors closed while the heat or A/C is running. We recommend about 72°F.</p>"
+      },
+      {
+       "title": "Safety",
+       "html": "<p>There is a <strong>fire extinguisher on every floor</strong>, and the smoke alarms also detect carbon monoxide.</p><p>The breaker panel is in the lower level, off the bunk room. If anything trips or stops working, please contact us.</p>"
       }
      ]
     }

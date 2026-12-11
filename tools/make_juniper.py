@@ -59,7 +59,8 @@ ci['groups'][0]['items'] = [
         ask('Gate', 'Gate code for River Ridge on the Toccoa, how the keypad works (enter code then #?), and whether it ever changes.', 'gate code + how the keypad works'),
         'Please do not share the gate code outside your group.')),
     item('Access Codes / Instructions', p(
-        'Juniper Ridge has self check-in through the smart lock on the front door. Your door code is sent to you before arrival.',
+        'Juniper Ridge has self check-in through the <strong>Schlage smart lock</strong> on the front door. Your door code is:',
+        '<strong>1552</strong>',
         ask('Door', 'Front door smart lock brand/model, whether Hospitable can manage it, and how to lock it from outside (button or keypad).', 'front door lock model + how to lock it'),
         'Please make sure all exterior doors are locked whenever you leave.',
         '* If for some reason the code doesn\'t work please call us at <a href="tel:+17752578297">775-257-8297 (775-BKSTAYS)</a>. '
@@ -115,7 +116,7 @@ new += [
     item('Community Rules (River Ridge)', p(
         'River Ridge on the Toccoa is a private community. Please be respectful of our neighbors, keep noise down outdoors, and drive slowly on the gravel roads.',
         ask('HOA', 'River Ridge HOA rules guests must follow (quiet hours, speed limit, river park hours, golf carts/ATVs, fireworks, fishing rules, anything else).', 'River Ridge HOA rules for guests'))),
-    item('Quiet Hours', p('Quiet hours are <strong>10:00 PM to 7:00 AM</strong>. Please keep outdoor noise and music low, especially on the decks, at the fire pits and at the river.')),
+    item('Quiet Hours', p('Quiet hours are <strong>10:00 PM to 8:00 AM</strong>. Please keep outdoor noise and music low, especially on the decks, at the fire pits and at the river.')),
 ]
 rules['groups'][0]['items'] = new
 sections['rules'] = rules
@@ -123,7 +124,8 @@ sections['rules'] = rules
 # ---------- The Home ----------
 ask('Wi-Fi', 'Wi-Fi network name(s) and password(s). Is there a separate network for the TVs/devices that guests should not use?')
 sections['wifi'] = sec('wifi', 'WiFi / Internet Details', 'wifi', [item('Wi-Fi / Internet Details', p(
-    'There is free 1 Gig Wi-Fi throughout the home.',
+    'There is free 1 Gig Wi-Fi throughout the home, with extenders in the great room and the upper primary bedroom. The details are:',
+    'Wi-Fi Name: <strong>Juniper Ridge</strong><br>Password: <strong>Teetimeblueridge23</strong>',
     'The service is provided for your enjoyment but you are responsible for safe and appropriate use and complying with all laws. If there is any loss of service please contact us.'))])
 
 sections['accessibility'] = sec('accessibility', 'Accessibility', 'accessibility', [item('Accessible Main Level', p(
@@ -191,11 +193,12 @@ sections['laundry'] = sec('laundry', 'Laundry', 'washing-machine', [item('Laundr
 
 sections['river-access'] = sec('river-access', 'River Access + River Park', 'waves', [
     item('Getting to the River Lot', p(
-        'Juniper Ridge comes with access to a <strong>river lot on the Toccoa River</strong>, about a <strong>1/4 mile</strong> from the house, across the Blue Ridge Scenic Railway tracks.',
+        'Juniper Ridge comes with access to a <strong>river lot on the Toccoa River</strong>, about a <strong>1/4 mile</strong> from the house, across the Blue Ridge Scenic Railway tracks. You can drive down, or walk it for a little workout.',
+        'Down by the water there is a level play area with a swing and a pergola.',
         ask('River', 'Exact directions from the house to the river lot (walk or drive?), where to park at the river, and how to spot which lot is ours (sign/number).', 'directions to the river lot, walk or drive, where to park + how to find our lot'),
         'Please stop, look and listen before crossing the railroad tracks, and keep kids close.'), IMG('riverlot')),
     item('Guests-Only Fire Pit', p(
-        'The river lot has a <strong>private fire pit</strong> with seating for 8, just for our guests.',
+        'The river lot has a <strong>private fire pit</strong> with 8 chairs, just for Juniper Ridge guests.',
         ask('River', 'What games/chairs are kept at the river lot, and is anything locked up (storage box + code)?', 'what games/chairs are at the river lot + any storage box code'))),
     item('Community Pavilion, Gazebo + Lawn', p(
         'Next to our lot, River Ridge has a covered <strong>picnic pavilion</strong>, an octagon <strong>gazebo with a swing</strong> and an open lawn. '
@@ -226,13 +229,14 @@ sections['trash'] = sec('trash', 'Trash + Recycling', 'trash-2', [item('Trash', 
     'The trash must be in a bag and in the can. Un-bagged trash left anywhere could result in an additional cleaning fee.'))])
 
 sections['tv-streaming'] = sec('tv-streaming', 'TVs + Streaming + Sonos', 'tv', [item('TVs + Streaming', p(
-    'Every TV is a Smart TV, including the 75" TVs in the great room, game room and on both decks. Log in to your own streaming accounts. Please log out before you leave.',
+    'Every TV is a Smart TV, including the 75" TVs in the great room, game room and on both decks. The great room and game room TVs also have cable. For everything else, log in to your own streaming accounts. Please log out before you leave.',
     'The great room has a <strong>Sonos</strong> soundbar. ' + ask('TV', 'How do guests play music on the Sonos (Sonos app, AirPlay, Spotify Connect?) and which TVs have cable vs streaming only?', 'how to play music on the Sonos + which TVs have cable')), IMG('tv'))])
 
 sections['thermostat'] = sec('thermostat', 'Thermostat', 'thermometer', [item('Heating / Cooling', p(
-    'When you arrive, the thermostat should be set somewhere between 70-74°F, but you can adjust if you need. '
+    'The home has heat pump heating and cooling, with a <strong>Nest thermostat on each level</strong> (3 total). When you arrive, the thermostat should be set somewhere between 70-74°F, but you can adjust if you need. '
     'Please keep windows and outside doors closed while the heat or A/C is running. We recommend about 72°F.',
-    ask('Thermostat', 'How many thermostats and where (one per level?), brand, and any lock-out range or schedule set on them.', 'how many thermostats + where')))])
+    ask('Thermostat', 'Any lock-out range or schedule set on the Nest thermostats?'))),
+    item('Safety', p('There is a <strong>fire extinguisher on every floor</strong>, and the smoke alarms also detect carbon monoxide.', 'The breaker panel is in the lower level, off the bunk room. If anything trips or stops working, please contact us.'))])
 
 sections['bedrooms'] = sec('bedrooms', 'Bedrooms + Bathrooms', 'bed-double', [
     item('Bedrooms', '<ul>'
