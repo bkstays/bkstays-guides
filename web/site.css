@@ -163,6 +163,25 @@ section.dark .feature p { color: #bdbdb8; }
 .perks div::before { content: "✓"; color: var(--pink-ink); font-weight: 800; }
 .mobile-book { display: none; }
 
+/* "See all photos" grid (Airbnb-style photo tour) */
+.pg { position: fixed; inset: 0; background: #fff; z-index: 90; display: none; flex-direction: column; }
+.pg.open { display: flex; }
+.pg-bar { display: flex; align-items: center; gap: 12px; padding: 10px 16px; border-bottom: 1px solid var(--line); background: #fff; }
+.pg-bar button { background: none; border: 0; font: inherit; font-weight: 700; font-size: 1rem; cursor: pointer; padding: 8px 12px; border-radius: 999px; color: var(--text); }
+.pg-bar button:hover { background: #f2f1ec; }
+.pg-bar b { font-weight: 700; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.pg-bar span { margin-left: auto; color: var(--muted); font-size: .92rem; white-space: nowrap; }
+.pg-scroll { flex: 1; overflow-y: auto; -webkit-overflow-scrolling: touch; }
+.pg-grid { max-width: 880px; margin: 0 auto; padding: 24px 20px 64px; display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.pg-grid button { padding: 0; border: 0; background: #ecebe6; cursor: zoom-in; aspect-ratio: 3 / 2; overflow: hidden; border-radius: 6px; }
+.pg-grid button.w { grid-column: span 2; }
+.pg-grid img { width: 100%; height: 100%; object-fit: cover; display: block; transition: opacity .2s; }
+.pg-grid button:hover img { opacity: .9; }
+@media (max-width: 640px) {
+  .pg-grid { padding: 10px 8px 40px; gap: 6px; }
+  .pg-grid button { border-radius: 4px; }
+}
+
 /* lightbox */
 .lb { position: fixed; inset: 0; background: rgba(0,0,0,.94); z-index: 100; display: none; flex-direction: column; }
 .lb.open { display: flex; }

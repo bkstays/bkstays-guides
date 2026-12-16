@@ -258,6 +258,28 @@ def iv(h, i):
     src = h.get('img_src', {}).get(i)
     return f'?v={os.path.basename(src)[:8]}' if src else ''
 
+
+def photo_viewer(data, n, name):
+    """'See all photos' grid (like Airbnb's photo tour) + one-at-a-time lightbox.
+    The grid shows the n gallery photos; floor plans (after them in data) open straight in the lightbox."""
+    return f'''<div class="pg" id="pg" aria-hidden="true"><div class="pg-bar"><button type="button" id="pgx" aria-label="Close photos">&#8249; Back</button><b>{esc(name)}</b><span>{n} photos</span></div>
+<div class="pg-scroll" id="pgs"><div class="pg-grid" id="pgg"></div></div></div>
+<div class="lb" id="lb"><div class="bar"><span id="lbn"></span><button type="button" id="lbx">Close ✕</button></div>
+<div class="stage"><button class="nav-l" type="button" id="lbp" aria-label="Previous">‹</button><img id="lbi" alt=""><button class="nav-r" type="button" id="lbnx" aria-label="Next">›</button></div><div class="cap" id="lbc"></div></div>
+<script>(function(){{var D={data},N={n},i=0,lb=document.getElementById('lb'),im=document.getElementById('lbi'),cp=document.getElementById('lbc'),nn=document.getElementById('lbn'),pg=document.getElementById('pg'),pgg=document.getElementById('pgg'),pgs=document.getElementById('pgs'),built=false,pushed=false;
+function show(k){{i=(k+D.length)%D.length;im.src=D[i][0];cp.textContent=D[i][1]||'';nn.textContent=(i+1)+' / '+D.length;}}
+function openLb(k){{show(k);lb.classList.add('open');document.body.style.overflow='hidden';}}
+function closeLb(){{lb.classList.remove('open');if(!pg.classList.contains('open'))document.body.style.overflow='';}}
+function build(){{if(built)return;built=true;for(var k=0;k<Math.min(N,D.length);k++){{var b=document.createElement('button'),w=(k%3===0);b.type='button';b.className=w?'w':'';b.dataset.i=k;b.setAttribute('aria-label','Photo '+(k+1)+' of '+N);var g=document.createElement('img');g.loading='lazy';g.alt=D[k][1]||'';g.src=w?D[k][0]:D[k][0].replace('.jpg','-sm.jpg');b.appendChild(g);b.addEventListener('click',function(){{openLb(+this.dataset.i)}});pgg.appendChild(b);}}}}
+function openPg(k){{build();pg.classList.add('open');pg.setAttribute('aria-hidden','false');document.body.style.overflow='hidden';if(!pushed){{try{{history.pushState({{bkPhotos:1}},'');pushed=true}}catch(e){{}}}}var t=pgg.children[k||0];pgs.scrollTop=0;if(k&&t)setTimeout(function(){{t.scrollIntoView({{block:'center'}})}},30);}}
+function closePg(fromPop){{pg.classList.remove('open');pg.setAttribute('aria-hidden','true');lb.classList.remove('open');document.body.style.overflow='';if(pushed&&!fromPop){{pushed=false;try{{history.back()}}catch(e){{}}}}pushed=false;}}
+window.addEventListener('popstate',function(){{if(pg.classList.contains('open'))closePg(true);}});
+document.querySelectorAll('.gallery button').forEach(function(b){{b.addEventListener('click',function(){{openPg(b.classList.contains('all')?0:+b.dataset.i);}});}});
+document.querySelectorAll('.floorplans button').forEach(function(b){{b.addEventListener('click',function(){{openLb(+b.dataset.i);}});}});
+document.getElementById('pgx').onclick=function(){{closePg(false)}};document.getElementById('lbx').onclick=closeLb;document.getElementById('lbp').onclick=function(){{show(i-1)}};document.getElementById('lbnx').onclick=function(){{show(i+1)}};
+document.addEventListener('keydown',function(e){{if(lb.classList.contains('open')){{if(e.key==='Escape')closeLb();if(e.key==='ArrowLeft')show(i-1);if(e.key==='ArrowRight')show(i+1);return;}}if(pg.classList.contains('open')&&e.key==='Escape')closePg(false);}});
+var x0=null;lb.addEventListener('touchstart',function(e){{x0=e.touches[0].clientX}});lb.addEventListener('touchend',function(e){{if(x0===null)return;var dx=e.changedTouches[0].clientX-x0;if(Math.abs(dx)>40)show(i+(dx<0?1:-1));x0=null;}});}})();</script>'''
+
 def build_property(h):
     p = '../'
     imgs = h['imgs']
@@ -293,15 +315,7 @@ def build_property(h):
 </div>
 <section class="block white"><div class="wrap"><div class="section-head"><h2>More homes you'll love</h2><a class="btn ghost sm" href="{p}homes/">All homes</a></div><div class="homes">{"".join(card(o, p) for o in others)}</div></div></section>
 <div class="mobile-book"><div><b>{esc(h["name"])}</b><span class="muted">{" · ".join(facts(h)[:2])}</span></div><a class="btn pink sm" href="#book">Check dates</a></div>
-<div class="lb" id="lb"><div class="bar"><span id="lbn"></span><button type="button" id="lbx">Close ✕</button></div>
-<div class="stage"><button class="nav-l" type="button" id="lbp" aria-label="Previous">‹</button><img id="lbi" alt=""><button class="nav-r" type="button" id="lbnx" aria-label="Next">›</button></div><div class="cap" id="lbc"></div></div>
-<script>(function(){{var D={data},i=0,lb=document.getElementById('lb'),im=document.getElementById('lbi'),cp=document.getElementById('lbc'),n=document.getElementById('lbn');
-function show(k){{i=(k+D.length)%D.length;im.src=D[i][0];cp.textContent=D[i][1]||'';n.textContent=(i+1)+' / '+D.length;}}
-document.querySelectorAll('.gallery button, .floorplans button').forEach(function(b){{b.addEventListener('click',function(){{show(+b.dataset.i);lb.classList.add('open');document.body.style.overflow='hidden';}});}});
-function close(){{lb.classList.remove('open');document.body.style.overflow='';}}
-document.getElementById('lbx').onclick=close;document.getElementById('lbp').onclick=function(){{show(i-1)}};document.getElementById('lbnx').onclick=function(){{show(i+1)}};
-document.addEventListener('keydown',function(e){{if(!lb.classList.contains('open'))return;if(e.key==='Escape')close();if(e.key==='ArrowLeft')show(i-1);if(e.key==='ArrowRight')show(i+1);}});
-var x0=null;lb.addEventListener('touchstart',function(e){{x0=e.touches[0].clientX}});lb.addEventListener('touchend',function(e){{if(x0===null)return;var dx=e.changedTouches[0].clientX-x0;if(Math.abs(dx)>40)show(i+(dx<0?1:-1));x0=null;}});}})();</script>'''
+{photo_viewer(data, len(imgs), h["name"])}'''
     desc = re.sub(r'\s+', ' ', clean(h['summary']))[:155]
     write(f'{h["slug"]}/index.html', page(p, f'{h["name"]} | {h["city"]}, {h["st"]} | BK Stays', desc, body, body_cls='has-mb'))
 
