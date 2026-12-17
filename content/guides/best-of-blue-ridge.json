@@ -351,7 +351,7 @@
       },
       {
        "title": "Security Camera",
-       "html": "<p>Guests acknowledge and accept there are cameras located on the exterior of the property. Guests hereby acknowledge that the cameras location records video directly in front of the front entrance door and leading to the parking area, and this constitutes a public area. Guests understand that video may be captured, and no conversations located within this area may be deemed confidential. The intent of this camera is not to infringe on the privacy of Guests, but to serve as a safety and security measure.</p>"
+       "html": "<p>Guests acknowledge and accept there is a camera located in the building hallway outside the unit. Guests hereby acknowledge that the camera records video of the hallway only, and this constitutes a public area. There are no cameras inside the unit. Guests understand that video may be captured, and no conversations located within this area may be deemed confidential. The intent of this camera is not to infringe on the privacy of Guests, but to serve as a safety and security measure.</p>"
       },
       {
        "title": "Septic and Plumbing",
@@ -412,7 +412,7 @@
      "items": [
       {
        "title": "Heating / Cooling",
-       "html": "<p>There is a smart thermostat on the wall that allows you to control the temperature of the home. When you arrive, the thermostat should be set to keep the temperature between 70-74°F - but you can adjust if you need. If you're running the air conditioning or heating - Please keep all windows and outside doors closed to ensure it operates at maximum efficiency. We recommend a setting of about 72°F which we find keeps the place at a comfortable temperature.</p>",
+       "html": "<p>There is a Honeywell thermostat on the wall that allows you to control the temperature of the home. When you arrive, the thermostat should be set to keep the temperature between 70-74°F - but you can adjust if you need. If you're running the air conditioning or heating - Please keep all windows and outside doors closed to ensure it operates at maximum efficiency. We recommend a setting of about 72°F which we find keeps the place at a comfortable temperature.</p>",
        "photo": "6dcf0c01138989074a4f45f1ba6e2775.jpg"
       }
      ]
