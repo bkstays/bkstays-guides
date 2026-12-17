@@ -38,3 +38,5 @@
 - [ ] Rental agreements: upload/attach as needed
 - [ ] Lock guidebooks to booked guests only (check email/reservation against Hospitable)
 - [ ] Change Birdie Blue and Bellaire Ex door codes (guidebooks were viewable by non-guests Nov 13-22)
+- [x] Website page (docs/www/juniper-ridge): EV charger removed, river lot line, bunk room typo fixed, Toccoa Ridge pavilion photo (22) removed — patched in the built page Dec 17. Hospitable's own "direct" description still has the old text, so a rebuild from Hospitable data would bring it back until Hospitable is updated.
+- [ ] River lot games: re-add "lawn games" (Airbnb Life size games amenity, listing text, guidebook) after Brian restocks the box (1st-2nd week of Jan)
