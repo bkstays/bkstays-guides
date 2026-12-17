@@ -24,9 +24,9 @@
 - [ ] New front door lock: after install, update the door code in the guidebook (currently 1552)
 - [ ] Hot tub + fireplace instructions (Brandon to add)
 - [ ] Outdoor games: TBD
-- [ ] River Ridge HOA rules: TBD
-- [ ] EV charger details: TBD
-- [ ] Trash day + bin location + recycling: TBD (Brandon to add)
+- [x] River Ridge HOA rules: one-paragraph summary + guidelines PDF in Rules (Dec 17)
+- [x] EV charger: never installed, removed from guidebook (Dec 17)
+- [x] Trash: bear box holds 3 cans, hauled after each stay (Dec 17)
 - [x] Gate code (655229), Wi-Fi, Nest thermostats, river lot, quiet hours 10-8, no firewood: in guidebook
 - [x] Smoking: no smoking anywhere, same as all homes
 - [ ] Listing text: bunk room "shares Bathroom 4 with bedroom 4" should be bedroom 5
