@@ -74,8 +74,7 @@
     "lib:random-recommendations",
     "lib:water-activities",
     "lib:waterfalls",
-    "lib:weather",
-    "lib:real-estate"
+    "lib:weather"
    ]
   }
  ],
@@ -220,6 +219,11 @@
        "title": "Returning Guests",
        "html": "<p>We would love to have you stay again! In fact, please take advantage of booking directly with us at <a href=\"https://www.bkstays.com/about-us\">bkstays.com </a>- please reach out to us on Instagram, Facebook, or directly at <a href=\"tel:+17752578297\">775-257-8297 (775-BKSTAYS)</a>. </p>",
        "photoHidden": "5e53f078d45d701f01a19dcba10f0cc7.jpg"
+      },
+      {
+       "title": "Own a Piece of the Mountains",
+       "html": "<p>Enjoying the mountains? If you've ever thought about coming back to a place of your own, meet our good friend Steve Cantonis.</p><p>Steve is a trusted, knowledgeable agent in Blue Ridge who specializes in mountain cabins, and he even builds pools for them. No pressure and no strings attached, just an honest first conversation.</p><p><strong>Steve Cantonis, REALTOR®</strong><br>Ansley Real Estate · Christie's International Real Estate<br><strong>Mobile:</strong> <a href=\"tel:+17703291948\">770-329-1948</a><br><strong>Email:</strong> <a href=\"mailto:stevecantonis@ansleyre.com\">stevecantonis@ansleyre.com</a><br><strong>Office:</strong> 165 Depot Street, Blue Ridge, GA 30513</p><p><a href=\"https://www.cantonis.net/\">Visit cantonis.net</a></p>",
+       "photo": "steve-cantonis.jpg"
       },
       {
        "title": "Follow Us On Social Media",
