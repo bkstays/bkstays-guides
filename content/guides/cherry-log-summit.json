@@ -67,7 +67,8 @@
     "lib:random-recommendations",
     "lib:water-activities",
     "lib:waterfalls",
-    "lib:weather"
+    "lib:weather",
+    "lib:real-estate"
    ],
    "sort": "az",
    "sortInside": true
