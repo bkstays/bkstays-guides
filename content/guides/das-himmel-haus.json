@@ -53,7 +53,8 @@
     "pool",
     "tv-streaming",
     "heating-cooling",
-    "bedrooms"
+    "bedrooms",
+    "floor-plan"
    ]
   },
   {
@@ -565,11 +566,23 @@
        "title": "Bathrooms",
        "photo": "das-himmel-haus-bath.jpg",
        "html": "<ul><li><strong>Bathroom 1</strong> - main level, walk-in shower, shared</li><li><strong>Bathroom 2</strong> - upstairs, tub/shower combo, shared</li><li><strong>Bathroom 3</strong> - downstairs, walk-in shower, shared</li></ul><p>All three bathrooms were renovated in November 2025, and each has towels, bath mats, soap, shampoo, conditioner, body wash, lotion and a hair dryer.</p>"
-      },
+      }
+     ]
+    }
+   ]
+  },
+  "floor-plan": {
+   "id": "floor-plan",
+   "title": "Floor Plan",
+   "icon": "map",
+   "groups": [
+    {
+     "title": "",
+     "items": [
       {
        "title": "Floor Plan",
-       "photo": "das-himmel-haus-floor-1.jpg",
-       "html": "<p>1st floor (above), then the 2nd and 3rd floors.</p><p><strong>2nd floor</strong></p><p><img src=\"../img/das-himmel-haus-floor-2.jpg\" alt=\"2nd floor\"></p><p><strong>3rd floor</strong></p><p><img src=\"../img/das-himmel-haus-floor-3.jpg\" alt=\"3rd floor\"></p>"
+       "photo": "das-himmel-haus-floor-2.jpg",
+       "html": "<p>Main level (above, labeled 2nd floor), then upstairs (3rd floor) and the lower level (1st floor).</p><p><strong>Upstairs (3rd floor)</strong></p><p><img src=\"../img/das-himmel-haus-floor-3.jpg\" alt=\"Upstairs floor plan\"></p><p><strong>Lower level (1st floor)</strong></p><p><img src=\"../img/das-himmel-haus-floor-1.jpg\" alt=\"Lower level floor plan\"></p>"
       }
      ]
     }
