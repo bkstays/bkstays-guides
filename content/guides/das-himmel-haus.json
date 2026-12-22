@@ -53,8 +53,7 @@
     "pool",
     "tv-streaming",
     "heating-cooling",
-    "bedrooms",
-    "floor-plan"
+    "bedrooms"
    ]
   },
   {
@@ -566,19 +565,7 @@
        "title": "Bathrooms",
        "photo": "das-himmel-haus-bath.jpg",
        "html": "<ul><li><strong>Bathroom 1</strong> - main level, walk-in shower, shared</li><li><strong>Bathroom 2</strong> - upstairs, tub/shower combo, shared</li><li><strong>Bathroom 3</strong> - downstairs, walk-in shower, shared</li></ul><p>All three bathrooms were renovated in November 2025, and each has towels, bath mats, soap, shampoo, conditioner, body wash, lotion and a hair dryer.</p>"
-      }
-     ]
-    }
-   ]
-  },
-  "floor-plan": {
-   "id": "floor-plan",
-   "title": "Floor Plan",
-   "icon": "map",
-   "groups": [
-    {
-     "title": "",
-     "items": [
+      },
       {
        "title": "Floor Plan",
        "photo": "das-himmel-haus-floor-2.jpg",

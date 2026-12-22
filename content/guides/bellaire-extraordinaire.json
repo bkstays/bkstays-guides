@@ -55,8 +55,7 @@
     "trash",
     "tv-streaming",
     "thermostat",
-    "bedrooms",
-    "floor-plan"
+    "bedrooms"
    ]
   },
   {
@@ -616,19 +615,7 @@
        "title": "Bathrooms",
        "photo": "bellaire-extraordinaire-bath.jpg",
        "html": "<ul><li><strong>Bathroom 1</strong> - main level, shared, renovated tiled shower</li><li><strong>Bathroom 2</strong> - lower level, private ensuite for Bedroom 2</li><li><strong>Bathroom 3</strong> - lower level, shared full bath with shower/tub</li></ul><p>All bathrooms have hair dryers, shampoo, conditioner, body wash and lotion.</p>"
-      }
-     ]
-    }
-   ]
-  },
-  "floor-plan": {
-   "id": "floor-plan",
-   "title": "Floor Plan",
-   "icon": "map",
-   "groups": [
-    {
-     "title": "",
-     "items": [
+      },
       {
        "title": "Floor Plan",
        "photo": "bellaire-extraordinaire-floor-main.jpg",
