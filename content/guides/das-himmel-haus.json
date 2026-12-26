@@ -33,7 +33,7 @@
     "check-out-departure",
     "rules",
     "cancellation-policy",
-    "bk:about-us",
+    "about-us",
     "contact-us"
    ]
   },
@@ -485,7 +485,7 @@
       },
       {
        "title": "Pet Policy - Max 2 Dogs (with approval)",
-       "html": "<p>This home is pet-friendly, so you can bring your furry friend from home! <strong>Max 2 dogs allowed</strong> per stay, with approval. Hypoallergenic breeds are preferred.</p><p>All pets must be on your reservation. Please let us know beforehand so we can take the proper cleaning measures. A <strong>$150 pet fee</strong> will be added to your reservation for any approved pet before arrival.</p><p>If you bring a pet without notifying your hosts, you will be charged <strong>double</strong> for any unapproved pet.</p>"
+       "html": "<p>This home is pet-friendly, so you can bring your furry friend from home! <strong>Max 2 dogs allowed</strong> per stay, with approval. Hypoallergenic breeds are preferred.</p><p>All pets must be on your reservation. Please let us know beforehand so we can take the proper cleaning measures. A <strong>$150 pet fee</strong> will be added to your reservation for any approved pet before arrival.</p><p>If you bring a pet without notifying your hosts, you are subject to losing your security deposit.</p>"
       },
       {
        "title": "Quiet Hours",
@@ -570,6 +570,24 @@
        "title": "Floor Plan",
        "photo": "das-himmel-haus-floor-2.jpg",
        "html": "<p>Main level (above, labeled 2nd floor), then upstairs (3rd floor) and the lower level (1st floor).</p><p><strong>Upstairs (3rd floor)</strong></p><p><img src=\"../img/das-himmel-haus-floor-3.jpg\" alt=\"Upstairs floor plan\"></p><p><strong>Lower level (1st floor)</strong></p><p><img src=\"../img/das-himmel-haus-floor-1.jpg\" alt=\"Lower level floor plan\"></p>"
+      }
+     ]
+    }
+   ]
+  },
+  "about-us": {
+   "id": "about-us",
+   "title": "About Us",
+   "icon": "users",
+   "groups": [
+    {
+     "title": "",
+     "items": [
+      {
+       "title": "About Your Hosts",
+       "html": "<p>Das Himmel Haus is our home away from home in Northern Michigan, tucked inside Shanty Creek Resort just down the road from Schuss Mountain. The area has so much to offer for families, friends, and couples during every season of the year, from skiing and sledding in the winter to the lakes, trails, and golf courses in the summer. We have had the chance to experience a lot of what Bellaire and the surrounding area have to offer, but we still have a long bucket list waiting for our next adventure. We have a 6-year-old daughter and a 3-year-old son and love traveling and spending time exploring new places as a family.</p>",
+       "photo": "about-us-family-collage.jpg",
+       "photoFit": "full"
       }
      ]
     }

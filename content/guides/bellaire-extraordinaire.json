@@ -33,7 +33,7 @@
     "check-out-departure",
     "rules",
     "cancellation-policy",
-    "bk:about-us",
+    "about-us",
     "contact-us"
    ]
   },
@@ -620,6 +620,24 @@
        "title": "Floor Plan",
        "photo": "bellaire-extraordinaire-floor-main.jpg",
        "html": "<p>Main level (above, labeled 2nd floor) and the lower level (below, labeled 1st floor).</p><p><strong>Lower level (1st floor)</strong></p><p><img src=\"../img/bellaire-extraordinaire-floor-lower.jpg\" alt=\"Lower level floor plan\"></p>"
+      }
+     ]
+    }
+   ]
+  },
+  "about-us": {
+   "id": "about-us",
+   "title": "About Us",
+   "icon": "users",
+   "groups": [
+    {
+     "title": "",
+     "items": [
+      {
+       "title": "About Your Hosts",
+       "html": "<p>Bellaire Extraordinaire is our home away from home in Northern Michigan, close to Shanty Creek Resort and the town of Bellaire. The area has so much to offer for families, friends, and couples during every season of the year, from skiing and sledding in the winter to the lakes, trails, and golf courses in the summer. We have had the chance to experience a lot of what Bellaire and the surrounding area have to offer, but we still have a long bucket list waiting for our next adventure. We have a 6-year-old daughter and a 3-year-old son and love traveling and spending time exploring new places as a family.</p>",
+       "photo": "about-us-family-collage.jpg",
+       "photoFit": "full"
       }
      ]
     }
