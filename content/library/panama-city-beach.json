@@ -632,6 +632,24 @@
      ]
     }
    ]
+  },
+  "about-us": {
+   "id": "about-us",
+   "title": "About Us",
+   "icon": "users",
+   "groups": [
+    {
+     "title": "",
+     "items": [
+      {
+       "title": "About Your Hosts",
+       "html": "<p>We love Panama City Beach and are excited to share it with you! Between the beach, the Gulf and everything else the area has to offer, there's always something to do, whether you want to relax by the water all day or get out and explore. It's a great place to get away with family and friends, and we hope you enjoy your stay.</p>",
+       "photo": "about-us-family-collage.jpg",
+       "photoFit": "full"
+      }
+     ]
+    }
+   ]
   }
  }
 }
