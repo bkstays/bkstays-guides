@@ -31,7 +31,7 @@
     "check-out-departure",
     "rules",
     "cancellation-policy",
-    "bk:about-us",
+    "lib:about-us",
     "contact-us"
    ]
   },

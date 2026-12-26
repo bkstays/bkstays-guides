@@ -33,7 +33,7 @@
     "check-out-departure",
     "rules",
     "cancellation-policy",
-    "about-us",
+    "lib:about-us",
     "contact-us"
    ]
   },
@@ -570,24 +570,6 @@
        "title": "Floor Plan",
        "photo": "das-himmel-haus-floor-2.jpg",
        "html": "<p>Main level (above, labeled 2nd floor), then upstairs (3rd floor) and the lower level (1st floor).</p><p><strong>Upstairs (3rd floor)</strong></p><p><img src=\"../img/das-himmel-haus-floor-3.jpg\" alt=\"Upstairs floor plan\"></p><p><strong>Lower level (1st floor)</strong></p><p><img src=\"../img/das-himmel-haus-floor-1.jpg\" alt=\"Lower level floor plan\"></p>"
-      }
-     ]
-    }
-   ]
-  },
-  "about-us": {
-   "id": "about-us",
-   "title": "About Us",
-   "icon": "users",
-   "groups": [
-    {
-     "title": "",
-     "items": [
-      {
-       "title": "About Your Hosts",
-       "html": "<p>Das Himmel Haus is our home away from home in Northern Michigan, tucked inside Shanty Creek Resort just down the road from Schuss Mountain. The area has so much to offer for families, friends, and couples during every season of the year, from skiing and sledding in the winter to the lakes, trails, and golf courses in the summer. We have had the chance to experience a lot of what Bellaire and the surrounding area have to offer, but we still have a long bucket list waiting for our next adventure. We have a 6-year-old daughter and a 3-year-old son and love traveling and spending time exploring new places as a family.</p>",
-       "photo": "about-us-family-collage.jpg",
-       "photoFit": "full"
       }
      ]
     }

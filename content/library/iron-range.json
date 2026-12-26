@@ -433,6 +433,24 @@
      ]
     }
    ]
+  },
+  "about-us": {
+   "id": "about-us",
+   "title": "About Us",
+   "icon": "users",
+   "groups": [
+    {
+     "title": "",
+     "items": [
+      {
+       "title": "About Your Hosts",
+       "html": "<p>We sincerely love Northern Minnesota, the Iron Range, and Giant's Ridge, and are excited to share them all with you! The rolling hills and stunning fall colors make this area feel like a postcard come to life. Summers are all about fun in the sun&mdash;swimming, fishing, boating, and every kind of water activity you can think of. We&rsquo;re lucky to be close to the cozy little ski resort for winter adventures and surrounded by some great golf courses for those who love to hit the greens. You've chosen the perfect spot to enjoy the best of every season, and we can&rsquo;t wait for you to experience it too.</p>",
+       "photo": "about-us-family-collage.jpg",
+       "photoFit": "full"
+      }
+     ]
+    }
+   ]
   }
  }
 }

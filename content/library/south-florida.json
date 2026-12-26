@@ -357,6 +357,24 @@
      ]
     }
    ]
+  },
+  "about-us": {
+   "id": "about-us",
+   "title": "About Us",
+   "icon": "users",
+   "groups": [
+    {
+     "title": "",
+     "items": [
+      {
+       "title": "About Your Hosts",
+       "html": "<p>Brandon &amp; Katharina have been to Fort Lauderdale many times, however, our first trip as a family was back in January of 2022 and we fell further in love. The surrounding area has so much to offer for families, friends, and couples during every season of the year. The Oakland Park community vibes left such a good impression that we made the decision as a family to find our home away from home - Havana Haven. We haven&rsquo;t yet had the chance to experience everything South Florida has to offer and have a long bucket list waiting for our next adventure. We have a 6-year-old daughter and a 3-year-old son, and absolutely love traveling and spending time exploring new places as a family.</p>",
+       "photo": "about-us-family-collage.jpg",
+       "photoFit": "full"
+      }
+     ]
+    }
+   ]
   }
  }
 }
